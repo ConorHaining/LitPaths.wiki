@@ -7,3 +7,5 @@
 1. Press download webfont, copy the items from the `/font` folder into `/src/asset/font`
 
 1. Go to the css folder in the downloaded folder, and look at just the `fontello.css` file, you should be able to copy and paste that into where the existing font stuff is in the `src/styles.scss`
+
+1. Save the `config.json` from the downloaded folders as `fontello.config.json` in the root of the UI folder.
